@@ -126,6 +126,7 @@ flowchart LR
 How one run travels between the three layers (browser, Flask API, model workers):
 
 ```mermaid
+%%{init:{"sequence":{"diagramMarginX":60,"diagramMarginY":70,"mirrorActors":false}}}%%
 sequenceDiagram
     participant B as Browser (React + three.js)
     participant A as Flask API
