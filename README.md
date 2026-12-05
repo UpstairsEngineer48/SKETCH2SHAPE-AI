@@ -106,6 +106,7 @@ glTF viewer. Inside the app, the Studio page loads and exports the same files.
 ## How it works
 
 ```mermaid
+%%{init:{"flowchart":{"diagramPadding":50}}}%%
 flowchart LR
     A["Sketch<br/>canvas or upload"] --> B["1 · Preprocess<br/>control map"]
     B --> C["2 · ControlNet + SD 1.5<br/>sketch-guided render"]
@@ -113,6 +114,9 @@ flowchart LR
     D --> E["4 · Image to 3D<br/>InstantMesh / Hunyuan3D"]
     E --> F["Mesh check<br/>+ clean-up"]
     F --> G[("model.glb")]
+    G ~~~ H["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    classDef ghost fill:none,stroke:none,color:transparent
+    class H ghost
 ```
 
 | Stage | What happens | Model or tool | Output |
